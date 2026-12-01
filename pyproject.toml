@@ -28,7 +28,7 @@ documentation = "https://github.com/reitzig/espanso-nice-dev-refs/blob/main/READ
 
 [dependency-groups]
 dev = [
-    "assertpy==1.1",
+    "assertpy==2.36.1",
     "coverage[toml]==7.18.0",
     "poethepoet==0.49.0",
     "pytest==9.2.0",
