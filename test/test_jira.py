@@ -8,7 +8,7 @@ from scripts.label_for_url import determine_label
 @pytest.fixture(
     params=[
         "https://our-jira.my-org.de",
-        "https://my-org.atlassian.net",
+        "https://my-org.atlassian.net/jira",
     ]
 )
 def url_prefix(request: SubRequest) -> str:
